@@ -1,5 +1,5 @@
 # longest-valid-parentheses
-#Java solution using stack
+# Java solution using stack
 import java.util.*;
 
 public class Main {
